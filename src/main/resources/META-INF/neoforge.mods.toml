@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="far_sound"
+version="0.1.0"
+displayName="Far Sound"
+description="Distance attenuation, air absorption, propagation delay and Doppler shift."
+[[mixins]]
+config="far_sound.mixins.json"
+[[dependencies.far_sound]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.215,21.2)"
+[[dependencies.far_sound]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+
+[[dependencies.far_sound]]
+modId="yet_another_config_lib_v3"
+type="required"
+versionRange="[3.8.2,4)"
+side="CLIENT"

@@ -1,0 +1,2 @@
+{"required":true,"minVersion":"0.8","package":"dev.farsound.mixin","compatibilityLevel":"JAVA_21","mixins":["ServerMixin","SoundEventAccess"],"client":["EngineMixin","ChannelMixin","BufferMixin","LevelMixin"],"injectors":{"defaultRequire":1}}
+

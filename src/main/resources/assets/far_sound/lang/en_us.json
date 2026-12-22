@@ -1,0 +1,23 @@
+{
+  "far_sound.distance": "Distance",
+  "far_sound.general": "General",
+  "far_sound.medium": "Attenuation",
+  "far_sound.motion": "Motion",
+  "far_sound.travel": "Propagation",
+  "far_sound.effect": "Doppler effect",
+  "far_sound.unit": "%s m/s",
+  "far_sound.enabled": "Enable Far Sound",
+  "far_sound.enabled.help": "Process positional sounds in the world. Non-positional music and menu sounds stay unchanged.",
+  "far_sound.reach": "Hearing range",
+  "far_sound.reach.help": "At 100%, blasts reach the view distance plus extra chunks. Lower values make sounds fade sooner.",
+  "far_sound.air": "Air absorption",
+  "far_sound.air.help": "Higher values make distant sounds lose treble faster.",
+  "far_sound.delay": "Travel delay",
+  "far_sound.delay.help": "Sound arrives after the flash. At 144 blocks and 343 m/s the delay is 8 game ticks.",
+  "far_sound.speed": "Speed of sound",
+  "far_sound.speed.help": "One block represents one metre. Speed affects both delay and Doppler shift.",
+  "far_sound.doppler": "Shift strength",
+  "far_sound.doppler.help": "Approaching sounds rise in pitch and receding sounds fall. 0% disables the effect. 200% uses the calculated shift.",
+  "far_sound.masking": "Background masking",
+  "far_sound.masking.help": "At 0%, background sounds have no effect. At 100%, loud background sounds can completely mask a quiet distant source."
+}

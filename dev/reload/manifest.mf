@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Agent-Class: Reload
+Main-Class: Reload
+Can-Redefine-Classes: true
+Can-Retransform-Classes: true
+
